@@ -62,8 +62,8 @@ export const experience: Job[] = [
     location: "Toronto, ON",
     period: "Apr 2023 – Aug 2024",
     points: [
-      "Developed REST API endpoints to integrate Square's order management platform with Weebly's legacy transactional email system, supporting cancellation and refund notifications.",
-      "Led implementation of a frontend tax compliance feature supporting new Japanese invoicing regulations, addressing a critical churn risk affecting 85% of Japanese online sellers.",
+      "Designed and implemented REST APIs and fault-tolerant, SQS-backed workflows for cancellation and refund notifications, supporting an email infrastructure processing 1–2 million emails weekly.",
+      "Owned end-to-end delivery of a time-sensitive Japanese tax compliance feature, collaborating with product and cross-functional engineering teams to enable qualified invoice access and mitigate a potential 85% customer churn risk.",
       "Contributed to engineering design documents and REST API specifications for the email migration, including endpoint naming, request payload design, and integration with existing email workflows.",
     ],
   },
@@ -74,7 +74,9 @@ export const experience: Job[] = [
     period: "Jan 2021 – Apr 2023",
     points: [
       "Designed and implemented Python-based scheduling services using REST APIs, caching, and automated background jobs to coordinate satellite–ground station communications, reducing processing time by 97%.",
-      "Containerized worker services using Docker and automated deployment and orchestration with Ansible and Kubernetes.",
+      "Containerized worker services with Docker; automated cloud deployment and orchestration using Ansible and Kubernetes.",
+      "Increased CI/CD reliability by 50% via rigorous test auditing.",
+      "Independently built and deployed a React-based satellite operations dashboard using WebSockets and SSH, streamlining workflows by enabling operators to manage multiple terminal sessions directly from their browsers.",
       "Mentored a junior software developer and introduced a buddy system to support onboarding of new engineers.",
       "Co-chaired the Women's ERG.",
     ],
@@ -94,7 +96,7 @@ export const experience: Job[] = [
     location: "Toronto, ON",
     period: "Jan 2017 – Apr 2020",
     points: [
-      "Contributed to two peer-reviewed publications at leading venues through research in virtual reality and user experience.",
+      "Co-authored two peer-reviewed publications in virtual reality and human-computer interaction, with over 300 combined citations.",
     ],
   },
   {
