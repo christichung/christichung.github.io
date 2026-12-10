@@ -76,7 +76,7 @@ export const experience: Job[] = [
       "Designed and implemented Python-based scheduling services using REST APIs, caching, and automated background jobs to coordinate satellite–ground station communications, reducing processing time by 97%.",
       "Containerized worker services with Docker; automated cloud deployment and orchestration using Ansible and Kubernetes.",
       "Increased CI/CD reliability by 50% via rigorous test auditing.",
-      "Independently built and deployed a React-based satellite operations dashboard using WebSockets and SSH, streamlining workflows by enabling operators to manage multiple terminal sessions directly from their browsers.",
+      "Independently built and deployed a React-based satellite operations dashboard using WebSockets and SSH.",
       "Mentored a junior software developer and introduced a buddy system to support onboarding of new engineers.",
       "Co-chaired the Women's ERG.",
     ],
@@ -103,7 +103,7 @@ export const experience: Job[] = [
     company: "University of Toronto",
     role: "Help Centre Director & Teaching Assistant",
     location: "Toronto, ON",
-    period: "Sep 2014 – Apr 2020",
+    period: "Sep 2019 – Apr 2020",
     points: [
       "Coordinated computer science help-centre teaching assistants; led tutorials, supported students, and graded coursework.",
     ],
