@@ -4,6 +4,7 @@ import Artwork from "./components/Artwork";
 import Experience from "./components/Experience";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
+import Projects from "./components/Projects";
 import Publications from "./components/Publications";
 import Service from "./components/Service";
 import { profile } from "./data/content";
@@ -16,6 +17,7 @@ export default function App() {
         <Hero />
         <About />
         <Experience />
+        <Projects />
         <Publications />
         <Awards />
         <Service />

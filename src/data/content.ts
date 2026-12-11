@@ -100,6 +100,36 @@ export const experience: Job[] = [
   },
 ];
 
+export interface Project {
+  title: string;
+  year: string;
+  description: string;
+  url: string;
+  tags: string[];
+  // Screenshots live in public/projects/. Width and height are the image's pixel size,
+  // so the page can reserve space before the image loads.
+  image: string;
+  imageAlt: string;
+  width: number;
+  height: number;
+}
+
+export const projects: Project[] = [
+  {
+    title: "Color Wheel",
+    year: "2026",
+    description:
+      "A color picker designed to help digital artists create harmonious color palettes. Includes a luminosity lock that preserves brightness when adjusting hues, color harmony guides, saved swatches, and color history.",
+    url: "https://color-wheel.tomatosouu.workers.dev/",
+    tags: ["JavaScript", "Canvas", "OKLCH"],
+    image: "/projects/color-wheel.webp",
+    imageAlt:
+      "The Color Wheel app: an orange color picked on a hue ring and triangle, with a split-complementary harmony, saved swatches and color history",
+    width: 1600,
+    height: 972,
+  },
+];
+
 export interface Publication {
   title: string;
   authors: string;
