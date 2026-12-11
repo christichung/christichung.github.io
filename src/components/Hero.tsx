@@ -1,5 +1,5 @@
 import { profile } from "../data/content";
-import { ArrowIcon, BookIcon, GitHubIcon, LinkedInIcon, MailIcon, YouTubeIcon } from "./Icons";
+import { BookIcon, GitHubIcon, LinkedInIcon, MailIcon, YouTubeIcon } from "./Icons";
 
 const socials = [
   { href: `mailto:${profile.email}`, label: "Email", Icon: MailIcon },
@@ -19,16 +19,7 @@ export default function Hero() {
       </p>
 
       <div className="mt-8 flex flex-wrap items-center gap-3">
-        <a
-          href={profile.resume}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 rounded-full bg-zinc-900 px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-zinc-700 dark:bg-white dark:text-zinc-900 dark:hover:bg-zinc-200"
-        >
-          View resume
-          <ArrowIcon className="h-4 w-4" />
-        </a>
-        <div className="flex items-center gap-1">
+        <div className="-ml-2.5 flex items-center gap-1">
           {socials.map(({ href, label, Icon }) => (
             <a
               key={label}

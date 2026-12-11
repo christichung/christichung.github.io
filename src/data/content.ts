@@ -10,7 +10,6 @@ export const profile = {
   title: "Software Engineer & Artist",
   location: "Toronto, ON",
   email: "cachungchristina@gmail.com",
-  resume: "/docs/Christina_Chung_Resume.pdf",
   links: {
     linkedin: "https://www.linkedin.com/in/chrchung/",
     github: "https://github.com/christichung",
@@ -97,15 +96,6 @@ export const experience: Job[] = [
     period: "Jan 2017 – Apr 2020",
     points: [
       "Co-authored two peer-reviewed publications in virtual reality and human-computer interaction, with over 300 combined citations.",
-    ],
-  },
-  {
-    company: "University of Toronto",
-    role: "Help Centre Director & Teaching Assistant",
-    location: "Toronto, ON",
-    period: "Sep 2019 – Apr 2020",
-    points: [
-      "Coordinated computer science help-centre teaching assistants; led tutorials, supported students, and graded coursework.",
     ],
   },
 ];
