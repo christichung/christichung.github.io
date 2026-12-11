@@ -121,7 +121,7 @@ export const projects: Project[] = [
     description:
       "A color picker designed to help digital artists create harmonious color palettes. Includes a luminosity lock that preserves brightness when adjusting hues, color harmony guides, saved swatches, and color history.",
     url: "https://color-wheel.tomatosouu.workers.dev/",
-    tags: ["JavaScript", "Canvas", "OKLCH"],
+    tags: ["JavaScript"],
     image: "/projects/color-wheel.webp",
     imageAlt:
       "The Color Wheel app: an orange color picked on a hue ring and triangle, with a split-complementary harmony, saved swatches and color history",
