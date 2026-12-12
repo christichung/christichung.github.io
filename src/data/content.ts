@@ -119,7 +119,7 @@ export const projects: Project[] = [
     title: "Color Wheel",
     year: "2026",
     description:
-      "A color picker designed to help digital artists create harmonious color palettes. Includes a luminosity lock that preserves brightness when adjusting hues, color harmony guides, saved swatches, and color history.",
+      "A color picker designed to help digital artists create harmonious color palettes. It features a luminosity lock that preserves brightness when adjusting hues, as well as color harmony guides, both of which I find useful when picking colors.",
     url: "https://color-wheel.tomatosouu.workers.dev/",
     tags: ["JavaScript"],
     image: "/projects/color-wheel.webp",
