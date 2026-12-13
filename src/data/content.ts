@@ -105,6 +105,7 @@ export interface Project {
   year: string;
   description: string;
   url: string;
+  linkLabel?: string; // defaults to "Try it"
   tags: string[];
   // Screenshots live in public/projects/. Width and height are the image's pixel size,
   // so the page can reserve space before the image loads.
@@ -115,6 +116,19 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+  {
+    title: "p5.js Sketchbook",
+    year: "2026",
+    description:
+      "A collection of my creative coding experiments made with p5.js, including interactive sketches and generative art.",
+    url: "https://sketchbook.tomatosouu.workers.dev/",
+    linkLabel: "View sketches",
+    tags: ["p5.js", "JavaScript"],
+    image: "/projects/p5-sketchbook.webp",
+    imageAlt: "The p5.js sketchbook gallery, showing the Blooming Hearts sketch with pink hearts rising from two touching fingers",
+    width: 1600,
+    height: 1230,
+  },
   {
     title: "Color Wheel",
     year: "2026",

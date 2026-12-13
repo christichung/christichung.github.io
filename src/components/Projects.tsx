@@ -53,7 +53,7 @@ export default function Projects() {
               rel="noopener noreferrer"
               className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium hover:underline hover:underline-offset-4"
             >
-              Try it <ArrowIcon />
+              {project.linkLabel ?? "Try it"} <ArrowIcon />
             </a>
           </li>
         ))}
