@@ -121,20 +121,20 @@ export const projects: Project[] = [
     year: "2026",
     description:
       "A collection of my creative coding experiments made with p5.js, including interactive sketches and generative art.",
-    url: "https://sketchbook.tomatosouu.workers.dev/",
+    url: "https://sketchbook.soybeanstooo.workers.dev/",
     linkLabel: "View sketches",
     tags: ["p5.js", "JavaScript"],
     image: "/projects/p5-sketchbook.webp",
-    imageAlt: "The p5.js sketchbook gallery, showing the Blooming Hearts sketch with pink hearts rising from two touching fingers",
+    imageAlt: "The p5.js sketchbook gallery, showing a physics simulation of colorful circles and the Blooming Hearts sketch",
     width: 1600,
-    height: 1230,
+    height: 933,
   },
   {
     title: "Color Wheel",
     year: "2026",
     description:
       "A color picker designed to help digital artists create harmonious color palettes. It features a luminosity lock that preserves brightness when adjusting hues, as well as color harmony guides, both of which I find useful when picking colors.",
-    url: "https://color-wheel.tomatosouu.workers.dev/",
+    url: "https://color-wheel.soybeanstooo.workers.dev/",
     tags: ["JavaScript"],
     image: "/projects/color-wheel.webp",
     imageAlt:
