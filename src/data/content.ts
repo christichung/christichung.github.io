@@ -61,9 +61,8 @@ export const experience: Job[] = [
     location: "Toronto, ON",
     period: "Apr 2023 – Aug 2024",
     points: [
-      "Designed and implemented REST APIs and fault-tolerant, SQS-backed workflows for cancellation and refund notifications, supporting an email infrastructure processing 1–2 million emails weekly.",
+      "Implemented REST APIs and fault-tolerant, SQS-backed workflows for cancellation and refund notifications, supporting an email infrastructure processing 1–2 million emails weekly.",
       "Owned end-to-end delivery of a time-sensitive Japanese tax compliance feature, collaborating with product and cross-functional engineering teams to enable qualified invoice access and mitigate a potential 85% customer churn risk.",
-      "Contributed to engineering design documents and REST API specifications for the email migration, including endpoint naming, request payload design, and integration with existing email workflows.",
     ],
   },
   {
