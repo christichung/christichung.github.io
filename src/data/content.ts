@@ -116,15 +116,15 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    title: "p5.js Sketchbook",
+    title: "Coding Sketchbook",
     year: "2026",
     description:
-      "A collection of my creative coding experiments made with p5.js, including interactive sketches and generative art.",
+      "A collection of my creative coding projects, including interactive p5.js sketches, generative art, and a computer vision tool that finds every scene where a character is eating in an anime series.",
     url: "https://sketchbook.soybeanstooo.workers.dev/",
     linkLabel: "View sketches",
-    tags: ["p5.js", "JavaScript"],
+    tags: ["p5.js", "JavaScript", "Python"],
     image: "/projects/p5-sketchbook.webp",
-    imageAlt: "The p5.js sketchbook gallery, showing a physics simulation of colorful circles and the Blooming Hearts sketch",
+    imageAlt: "The coding sketchbook gallery, showing an anime episode timeline, a physics simulation of colorful circles, and the Blooming Hearts sketch",
     width: 1600,
     height: 933,
   },
