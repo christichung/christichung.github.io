@@ -119,7 +119,7 @@ export const projects: Project[] = [
     title: "Coding Sketchbook",
     year: "2026",
     description:
-      "A collection of my creative coding projects, including interactive p5.js sketches, generative art, and a computer vision tool that finds every scene where a character is eating in an anime series.",
+      "A collection of my coding projects, including interactive p5.js sketches, generative art, and small programs I build to learn new things.",
     url: "https://sketchbook.soybeanstooo.workers.dev/",
     linkLabel: "View sketches",
     tags: ["p5.js", "JavaScript", "Python"],
