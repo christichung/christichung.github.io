@@ -123,7 +123,7 @@ export const projects: Project[] = [
     url: "https://sketchbook.soybeanstooo.workers.dev/",
     linkLabel: "View sketches",
     tags: ["p5.js", "JavaScript", "Python"],
-    image: "/projects/p5-sketchbook.webp",
+    image: "/projects/coding-sketchbook.webp",
     imageAlt: "The coding sketchbook gallery, showing an anime episode timeline, a physics simulation of colorful circles, and the Blooming Hearts sketch",
     width: 1600,
     height: 933,
