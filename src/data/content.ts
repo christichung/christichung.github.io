@@ -19,7 +19,7 @@ export const profile = {
   about: [
     "Hi! I'm a software engineer based in Toronto with four years of experience at companies like Square, Kepler Communications, and TouchBistro.",
     "I graduated from the University of Toronto with a degree in Computer Science. After several years in the industry, I took some time to pursue my interest in visual arts through full-time study at Humber Polytechnic.",
-    "I'm now looking to return to software engineering, bringing both my technical experience and creative perspective to my work.",
+    "I'm now looking for opportunities where I can bring both my technical experience and creative perspective to my work.",
   ],
 };
 
